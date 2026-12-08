@@ -23,7 +23,7 @@
 
 Call the Kimi API through RunAPI with the official OpenAI SDK or any
 OpenAI-compatible client. Point clients at `https://runapi.ai/v1`, send
-`kimi-k3`, `kimi-k2.7-code`, `kimi-k2.6`, or `kimi-k2.5`, and pay through one RunAPI balance. This skill
+`kimi-k3.1-pro`, `kimi-k3`, `kimi-k2.7-code`, `kimi-k2.6`, or `kimi-k2.5`, and pay through one RunAPI balance. This skill
 teaches Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents how to wire Kimi
 requests through RunAPI.
 
@@ -86,17 +86,18 @@ Get a RunAPI API Key at <https://runapi.ai/api_keys>.
 
 | Model ID | Notes |
 |---|---|
+| `kimi-k3.1-pro` | Advanced Kimi reasoning for demanding text conversations |
 | `kimi-k3` | Current flagship with always-on reasoning; basic text requests only |
 | `kimi-k2.7-code` | Dedicated coding model with always-on thinking |
 | `kimi-k2.6` | Latest Kimi K2 chat workloads |
 | `kimi-k2.5` | Kimi K2.5 compatibility |
 
-## K3 and K2.7 Code capability boundary
+## K3.1 Pro, K3, and K2.7 Code capability boundary
 
 RunAPI supports basic text, final answers, canonical reasoning/cache Usage, and
-automatic cache handling for `kimi-k3` and `kimi-k2.7-code` across Chat
-Completions, Responses, Messages, and Gemini native. Raw `reasoning_content` is
-not returned.
+automatic cache handling for `kimi-k3.1-pro`, `kimi-k3`, and `kimi-k2.7-code`
+across Chat Completions, Responses, Messages, and Gemini native. Raw
+`reasoning_content` is not returned.
 
 Tools and tool history, multimodal content, structured output, explicit cache
 controls, stateful continuation, signed thoughts, and explicit reasoning

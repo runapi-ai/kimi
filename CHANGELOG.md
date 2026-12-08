@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.3.0](https://github.com/runapi-ai/kimi/releases/tag/v0.3.0) - 2026-12-08
+
+### Added
+- Add `kimi-k3.1-pro` to the supported models and describe its basic text reasoning boundary.
+
+### Changed
+- Populate Kimi supported model descriptions and add OpenAI Responses guidance to compatibility protocols.
+
+
 ## [v0.2.3](https://github.com/runapi-ai/kimi/releases/tag/v0.2.3) - 2026-08-12
 
 ### Changed
